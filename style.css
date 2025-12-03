@@ -1,0 +1,77 @@
+/* Custom Styles for Anti-Gravity Portfolio */
+
+:root {
+    --deep: #050505;
+    --navy: #0B2545;
+    --ocean: #0E6BFF;
+    --bright: #0A84FF;
+    --muted: #C8D6E5;
+}
+
+body {
+    background-color: var(--deep);
+    color: var(--muted);
+}
+
+/* Smooth Scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--deep);
+}
+
+::-webkit-scrollbar-thumb {
+    background: #1a1a1a;
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--ocean);
+}
+
+/* Glassmorphism & Cards */
+.glass-card {
+    background: rgba(11, 37, 69, 0.3);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+/* Text Selection */
+::selection {
+    background: var(--ocean);
+    color: white;
+}
+
+/* Image Masking for Hero */
+.mask-image-gradient {
+    mask-image: linear-gradient(to bottom, black 80%, transparent 100%);
+    -webkit-mask-image: linear-gradient(to bottom, black 80%, transparent 100%);
+}
+
+/* GSAP Animation Classes */
+.float-card {
+    will-change: transform;
+}
+
+/* Lenis Recommended CSS */
+html.lenis {
+    height: auto;
+}
+
+.lenis.lenis-smooth {
+    scroll-behavior: auto;
+}
+
+.lenis.lenis-smooth [data-lenis-prevent] {
+    overscroll-behavior: contain;
+}
+
+.lenis.lenis-stopped {
+    overflow: hidden;
+}
+
+.lenis.lenis-scrolling iframe {
+    pointer-events: none;
+}
